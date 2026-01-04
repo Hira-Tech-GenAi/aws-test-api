@@ -21,7 +21,7 @@ app.use(express.json())
 //------helth check
 
 app.get("/", (req, res) => {
-  res.status(200).send("Helth check success: Server is is is running")
+  res.status(200).send("Helth check success: Server is running")
 })
 
 app.use("/useradata", userRouter)
